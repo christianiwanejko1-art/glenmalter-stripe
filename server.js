@@ -36,11 +36,11 @@ const express = require('express');
 const cors = require('cors');
 const app = express();
 app.use(cors({
-    origin: 'http://127.0.0.1:5500'
+    origin: 'https://christianiwanejko1-art.github.io/glenmalter'
 }));
 
 app.use(express.json());
-const YOUR_DOMAIN = 'http://127.0.0.1:5500/';
+const YOUR_DOMAIN = 'https://christianiwanejko1-art.github.io/glenmalter';
 
 
 
@@ -66,7 +66,7 @@ app.post('/create-checkout-session', async (req, res) => {
     mode: 'payment',
     ui_mode: 'hosted_page',
     success_url: `${YOUR_DOMAIN}/success.html`,
-    cancel_url: `http://127.0.0.1:5500/checkout.html`,
+    cancel_url: `https://christianiwanejko1-art.github.io/glenmalter/checkout.html`,
 
     line_items: lineItems,
     billing_address_collection: 'auto',
